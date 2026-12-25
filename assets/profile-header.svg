@@ -33,14 +33,7 @@
   <style>
     .label { font-family: ui-monospace, Consolas, monospace; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
     .trace { fill: none; stroke: url(#line); }
-    .packet { stroke-dasharray: 36 520; animation: signal 4.8s linear infinite; }
-    .packet.secondary { animation-delay: -2.4s; }
-    .beacon { animation: breathe 4.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    @keyframes signal { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -556; } }
-    @keyframes breathe { 0%, 100% { opacity: .74; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) {
-      .packet, .beacon { animation: none; }
-    }
+    .packet { stroke: url(#line); stroke-dasharray: 82 474; }
   </style>
   <rect width="1056" height="320" rx="19" fill="url(#surface)"/>
   <rect width="1056" height="320" rx="19" fill="url(#halo)"/>
@@ -64,9 +57,31 @@
     <path d="M814 106h38l34 34v38l-34 34h-38l-34-34v-38z" fill="none" stroke="#f1b9db" stroke-opacity=".29"/>
     <path d="M808 159h50M833 134v50" stroke="#f4c8fd" stroke-opacity=".42" stroke-width="1"/>
     <circle cx="833" cy="159" r="12" fill="#f084f6" opacity=".54" filter="url(#glow)"/>
-    <circle cx="833" cy="159" r="5" fill="#ffe3ff" class="beacon"/>
-    <use href="#upper" class="trace packet" stroke-width="3"/>
-    <use href="#lower" class="trace packet secondary" stroke-width="3"/>
+    <circle cx="833" cy="159" r="5" fill="#ffe3ff">
+      <animate attributeName="r" values="5;8;5" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="833" cy="159" r="13" fill="none" stroke="#f8adfc" stroke-width="1.5">
+      <animate attributeName="r" values="13;28" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".72;0" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <use href="#upper" class="trace packet" stroke-width="3" opacity=".95">
+      <animate attributeName="stroke-dashoffset" from="82" to="-474" dur="4.4s" repeatCount="indefinite"/>
+    </use>
+    <use href="#lower" class="trace packet" stroke-width="3" opacity=".82">
+      <animate attributeName="stroke-dashoffset" from="82" to="-474" dur="5.6s" begin="-2.1s" repeatCount="indefinite"/>
+    </use>
+    <g>
+      <circle r="11" fill="#ff8a91" filter="url(#glow)"/>
+      <circle r="4.7" fill="#fff1d5"/>
+      <animateMotion dur="4.4s" repeatCount="indefinite"><mpath href="#upper"/></animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="4.4s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle r="11" fill="#b189ff" filter="url(#glow)"/>
+      <circle r="4.7" fill="#f1e6ff"/>
+      <animateMotion dur="5.6s" begin="-2.1s" repeatCount="indefinite"><mpath href="#lower"/></animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="5.6s" begin="-2.1s" repeatCount="indefinite"/>
+    </g>
     <circle cx="632" cy="113" r="4" fill="#ff9d76"/>
     <circle cx="632" cy="207" r="4" fill="#ff9d76"/>
     <circle cx="1011" cy="113" r="4" fill="#af98ff"/>
