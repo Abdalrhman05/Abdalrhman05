@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="320" viewBox="0 0 1056 320" role="img" aria-labelledby="title description">
+  <title id="title">Abdalrhman Jehad | Junior AI Engineer</title>
+  <desc id="description">Coral and violet lines pulse through a diagram of input, retrieval, and output. AI agents, RAG, and n8n automation.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1056" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#100d19"/>
+      <stop offset=".58" stop-color="#18101f"/>
+      <stop offset="1" stop-color="#271328"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="816" cy="165" r="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5d2c68" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#432044" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="626" y1="113" x2="1018" y2="206" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffa375"/>
+      <stop offset=".49" stop-color="#fa678e"/>
+      <stop offset="1" stop-color="#a68cff"/>
+    </linearGradient>
+    <linearGradient id="core" x1="772" y1="101" x2="890" y2="218" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fa8d9b" stop-opacity=".24"/>
+      <stop offset=".62" stop-color="#9662f4" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#43244e" stop-opacity=".73"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#c497e5" stroke-opacity=".1"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-70%" width="180%" height="240%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <path id="upper" d="M632 113h47c24 0 39 13 52 32l29 40c16 23 34 34 57 34h19c23 0 42-11 56-34l25-40c13-21 27-32 50-32h44"/>
+    <path id="lower" d="M632 207h47c24 0 39-13 52-32l29-40c16-23 34-34 57-34h19c23 0 42 11 56 34l25 40c13 21 27 32 50 32h44"/>
+  </defs>
+  <style>
+    .label { font-family: ui-monospace, Consolas, monospace; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+    .trace { fill: none; stroke: url(#line); }
+    .packet { stroke-dasharray: 36 520; animation: signal 4.8s linear infinite; }
+    .packet.secondary { animation-delay: -2.4s; }
+    .beacon { animation: breathe 4.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes signal { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -556; } }
+    @keyframes breathe { 0%, 100% { opacity: .74; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .packet, .beacon { animation: none; }
+    }
+  </style>
+  <rect width="1056" height="320" rx="19" fill="url(#surface)"/>
+  <rect width="1056" height="320" rx="19" fill="url(#halo)"/>
+  <path d="M621 31h400v258H621z" fill="url(#grid)"/>
+  <rect x=".5" y=".5" width="1055" height="319" rx="18.5" fill="none" stroke="#c3a8d3" stroke-opacity=".25"/>
+
+  <path d="M60 58h44" stroke="#ff937e" stroke-width="3" stroke-linecap="round"/>
+  <text x="60" y="90" fill="#ff9a86" class="label" style="font-size:14px;letter-spacing:3px">JUNIOR AI ENGINEER</text>
+  <text x="57" y="160" fill="#fff1e6" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" letter-spacing="-2.6">Abdalrhman Jehad</text>
+  <text x="60" y="203" fill="#dac5e5" font-family="Arial, Helvetica, sans-serif" font-size="25">AI Agents · RAG · n8n Automation</text>
+  <path d="M60 235h490" stroke="#c3a8d3" stroke-opacity=".25"/>
+  <text x="60" y="268" fill="#b8a0c7" class="label">AMMAN, JORDAN</text>
+
+  <g stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M632 160h379" fill="none" stroke="#805590" stroke-width="1" stroke-opacity=".54" stroke-dasharray="3 7"/>
+    <use href="#upper" class="trace" stroke-width="9" opacity=".38" filter="url(#glow)"/>
+    <use href="#lower" class="trace" stroke-width="9" opacity=".38" filter="url(#glow)"/>
+    <use href="#upper" class="trace" stroke-width="1.6" opacity=".62"/>
+    <use href="#lower" class="trace" stroke-width="1.6" opacity=".62"/>
+    <path d="M809 92h48l43 43v48l-43 43h-48l-43-43v-48z" fill="url(#core)" stroke="url(#line)" stroke-opacity=".76" stroke-width="1.5"/>
+    <path d="M814 106h38l34 34v38l-34 34h-38l-34-34v-38z" fill="none" stroke="#f1b9db" stroke-opacity=".29"/>
+    <path d="M808 159h50M833 134v50" stroke="#f4c8fd" stroke-opacity=".42" stroke-width="1"/>
+    <circle cx="833" cy="159" r="12" fill="#f084f6" opacity=".54" filter="url(#glow)"/>
+    <circle cx="833" cy="159" r="5" fill="#ffe3ff" class="beacon"/>
+    <use href="#upper" class="trace packet" stroke-width="3"/>
+    <use href="#lower" class="trace packet secondary" stroke-width="3"/>
+    <circle cx="632" cy="113" r="4" fill="#ff9d76"/>
+    <circle cx="632" cy="207" r="4" fill="#ff9d76"/>
+    <circle cx="1011" cy="113" r="4" fill="#af98ff"/>
+    <circle cx="1011" cy="207" r="4" fill="#af98ff"/>
+  </g>
+  <g class="label" fill="#d2bddd" text-anchor="middle">
+    <text x="648" y="261">INPUT</text>
+    <text x="833" y="261">RETRIEVAL</text>
+    <text x="991" y="261">OUTPUT</text>
+  </g>
+</svg>
