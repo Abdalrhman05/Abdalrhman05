@@ -14,14 +14,50 @@ I’m a final-year **Data Science and Artificial Intelligence** student at Appli
 
 ## Selected work
 
-| Project | What I built or contributed |
-| --- | --- |
-| [School Portal for TechVancer](https://www.linkedin.com/feed/update/urn:li:ugcPost:7452705769470427137/) | Worked with the **3m Elmajal** team on a bilingual school platform. Contributed to an n8n workflow that analyzes student results with Gemini and sends personalized parent updates through the Gmail API. **Sep 2025–May 2026.** |
-| **VigilantFace** · Graduation project in progress | My team is building a face authentication system that tests its defenses against manipulated images, detects suspicious sign-ins, and combines risk scoring with plain-language explanations. |
-| **Hayat** · Hack Ramadan Jordan 2026 | Built an n8n RAG chatbot that retrieves relevant information using Supabase vector search, answers with Gemini, and declines when the knowledge base lacks enough information. |
-| [AI Resume Analyzer](https://github.com/Abdalrhman05/AI-RESUME-ANALYZER) | Built a FastAPI and Azure AI Foundry application that turns PDF résumés into a score and structured feedback, with JSON parsing that handles inconsistent model responses. |
-| **AI Grade Predictor** | Built an n8n-powered Telegram bot with my team to predict exam grades and offer personalized study recommendations. We placed **11th out of 150 teams** in the Qafza and IEEE competition. |
-| [FocusLens](https://github.com/Abdalrhman05/FocusLens-AI) | Used Python and statistical analysis to explore short-form video habits, screen time, and cognitive performance, and documented the limits of the datasets. |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Workflow%20automation-8C4E9B?style=flat-square" alt="Workflow automation">
+      <h3><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7452705769470427137/">School Portal for TechVancer</a></h3>
+      <p><sub>3m Elmajal team · Sep 2025–May 2026</sub></p>
+      <p>Contributed to an n8n workflow for a bilingual school platform. It analyzes student results with Gemini and sends personalized parent updates through the Gmail API.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Biometric%20security-6C4B8F?style=flat-square" alt="Biometric security">
+      <h3>VigilantFace</h3>
+      <p><sub>Graduation project · In progress</sub></p>
+      <p>My team is building a face authentication system that tests its defenses against manipulated images, detects suspicious sign-ins, and combines risk scoring with plain-language explanations.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/RAG%20chatbot-7652A4?style=flat-square" alt="RAG chatbot">
+      <h3>Hayat</h3>
+      <p><sub>Hack Ramadan Jordan 2026</sub></p>
+      <p>Built an n8n chatbot that uses Supabase vector search and Gemini to answer from the Hayat knowledge base. It declines when the source lacks enough information.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/LLM%20application-A64F72?style=flat-square" alt="LLM application">
+      <h3><a href="https://github.com/Abdalrhman05/AI-RESUME-ANALYZER">AI Resume Analyzer</a></h3>
+      <p><sub>FastAPI · Azure AI Foundry</sub></p>
+      <p>Built an app that turns PDF résumés into a score and structured feedback, with JSON parsing that handles inconsistent model responses.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/AI%20competition-9B584D?style=flat-square" alt="AI competition">
+      <h3>AI Grade Predictor</h3>
+      <p><sub>Qafza and IEEE · 11th out of 150 teams</sub></p>
+      <p>Built an n8n-powered Telegram bot with my team to predict exam grades and give students personalized study recommendations.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Data%20research-694D95?style=flat-square" alt="Data research">
+      <h3><a href="https://github.com/Abdalrhman05/FocusLens-AI">FocusLens</a></h3>
+      <p><sub>Python · Statistical analysis</sub></p>
+      <p>Explored short-form video habits, screen time, and cognitive performance, and documented the limitations of the datasets.</p>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary>More university projects</summary>
@@ -35,11 +71,23 @@ I’m a final-year **Data Science and Artificial Intelligence** student at Appli
 
 ## Tools I work with
 
-| Area | Tools and techniques |
-| --- | --- |
-| **LLM applications** | AI agents, RAG, Google Gemini, prompt engineering, function calling, structured outputs, vector search |
-| **Automation and backend** | n8n, Python, FastAPI, REST APIs, webhooks, PostgreSQL and Supabase |
-| **Cloud and data** | Microsoft Azure, Azure AI Foundry, Copilot Studio, Power BI, scikit-learn, XGBoost |
+### LLM applications
+
+<p><img src="https://img.shields.io/badge/AI%20Agents-754692?style=flat-square" alt="AI Agents"> <img src="https://img.shields.io/badge/RAG-694D95?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/Gemini-8059AD?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini"></p>
+
+Prompt engineering, function calling, structured outputs, and vector search.
+
+### Automation and backend
+
+<p><img src="https://img.shields.io/badge/n8n-A93B5F?style=flat-square&amp;logo=n8n&amp;logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Python-46669A?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-357F76?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Supabase-357851?style=flat-square&amp;logo=supabase&amp;logoColor=white" alt="Supabase"></p>
+
+REST APIs, webhooks, and PostgreSQL.
+
+### Cloud and data
+
+<p><img src="https://img.shields.io/badge/Azure%20AI%20Foundry-426B9D?style=flat-square" alt="Azure AI Foundry"> <img src="https://img.shields.io/badge/Copilot%20Studio-674C9F?style=flat-square" alt="Copilot Studio"> <img src="https://img.shields.io/badge/Power%20BI-886330?style=flat-square" alt="Power BI"></p>
+
+Microsoft Azure, scikit-learn, and XGBoost.
 
 ## GitHub activity
 
