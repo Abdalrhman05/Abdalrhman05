@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-labelledby="title description">
+<title id="title">How I build</title>
+<desc id="description">Ground the answer. Validate the output. Make failures visible.</desc>
+<defs>
+<linearGradient id="surface" x2="840" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#100d19"/><stop offset=".58" stop-color="#18101f"/><stop offset="1" stop-color="#271328"/></linearGradient>
+<linearGradient id="line" x2="840" gradientUnits="userSpaceOnUse"><stop stop-color="#ffa375"/><stop offset=".49" stop-color="#fa678e"/><stop offset="1" stop-color="#a68cff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7a3a88" stop-opacity=".6"/><stop offset="1" stop-color="#432044" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="840" height="190" rx="16"/></clipPath>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#c497e5" stroke-opacity=".1"/></pattern>
+</defs>
+<style>
+.m{font-family:ui-monospace,Consolas,monospace;font-weight:700;letter-spacing:2px;font-size:12px}
+.t{fill:none;stroke:url(#line);stroke-linecap:round;stroke-linejoin:round}
+.p{stroke-dasharray:14 102;stroke-dashoffset:-42}
+
+@media (prefers-reduced-motion:no-preference){
+.p{animation:run 4.4s linear infinite}
+.b{animation:beat 3.8s ease-in-out infinite}
+.r{animation:ring 3.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes run{from{stroke-dashoffset:15}to{stroke-dashoffset:-101}}
+@keyframes beat{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes ring{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.9);opacity:0}}
+}
+</style>
+<rect width="840" height="190" rx="16" fill="url(#surface)"/>
+<g clip-path="url(#card)"><path d="M0 16H840V174H0z" fill="url(#grid)"/><circle cx="420" cy="78" r="230" fill="url(#halo)"/><path class="t" d="M24 78H816" stroke-width="7" opacity=".16"/><path class="t" d="M24 78H816" stroke-width="1.6" opacity=".6"/><path class="t p" d="M24 78H816" pathLength="100" stroke-width="3" style="animation-delay:-0s;animation-duration:5s"/><path class="t" d="M150 108C240 154 330 154 420 108S600 18 690 48" stroke-width="1" opacity=".35"/><polygon points="179.6,90.2 162.2,107.6 137.8,107.6 120.4,90.2 120.4,65.8 137.8,48.4 162.2,48.4 179.6,65.8" fill="#2b1533" stroke="url(#line)" stroke-width="1.5"/><circle class="r" cx="150" cy="78" r="16.0" fill="none" stroke="#f8adfc" opacity=".5" style="animation-delay:-0.0s"/><circle cx="150" cy="78" r="4" fill="#ffe3ff"/><text x="150" y="156" fill="#fff1e6" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Ground the answer.</text><polygon points="449.6,90.2 432.2,107.6 407.8,107.6 390.4,90.2 390.4,65.8 407.8,48.4 432.2,48.4 449.6,65.8" fill="#2b1533" stroke="url(#line)" stroke-width="1.5"/><circle class="r" cx="420" cy="78" r="16.0" fill="none" stroke="#f8adfc" opacity=".5" style="animation-delay:-1.2s"/><circle cx="420" cy="78" r="4" fill="#ffe3ff"/><text x="420" y="156" fill="#fff1e6" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Validate the output.</text><polygon points="719.6,90.2 702.2,107.6 677.8,107.6 660.4,90.2 660.4,65.8 677.8,48.4 702.2,48.4 719.6,65.8" fill="#2b1533" stroke="url(#line)" stroke-width="1.5"/><circle class="r" cx="690" cy="78" r="16.0" fill="none" stroke="#f8adfc" opacity=".5" style="animation-delay:-2.4s"/><circle cx="690" cy="78" r="4" fill="#ffe3ff"/><text x="690" y="156" fill="#fff1e6" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Make failures visible.</text><circle cx="24" cy="78" r="9.6" fill="#ff9d76" opacity=".2"/><circle cx="24" cy="78" r="4" fill="#ff9d76"/><circle cx="816" cy="78" r="9.6" fill="#af98ff" opacity=".2"/><circle cx="816" cy="78" r="4" fill="#af98ff"/></g>
+<rect x=".5" y=".5" width="839" height="189" rx="15.5" fill="none" stroke="#c3a8d3" stroke-opacity=".25"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="322" viewBox="-4 -4 420 322" role="img" aria-labelledby="title description">
+<title id="title">AI Resume Analyzer</title>
+<desc id="description">Built an app that turns PDF résumés into a score and structured feedback, with JSON parsing that handles inconsistent model responses.</desc>
+<defs>
+<linearGradient id="surface" x2="412" y2="314" gradientUnits="userSpaceOnUse"><stop stop-color="#100d19"/><stop offset=".58" stop-color="#18101f"/><stop offset="1" stop-color="#271328"/></linearGradient>
+<linearGradient id="line" x2="412" gradientUnits="userSpaceOnUse"><stop stop-color="#ffa375"/><stop offset=".49" stop-color="#fa678e"/><stop offset="1" stop-color="#a68cff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7a3a88" stop-opacity=".6"/><stop offset="1" stop-color="#432044" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="412" height="314" rx="16"/></clipPath>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#c497e5" stroke-opacity=".1"/></pattern>
+</defs>
+<style>
+.m{font-family:ui-monospace,Consolas,monospace;font-weight:700;letter-spacing:2px;font-size:12px}
+.t{fill:none;stroke:url(#line);stroke-linecap:round;stroke-linejoin:round}
+.p{stroke-dasharray:14 102;stroke-dashoffset:-42}
+.gauge{stroke-dasharray:100 200;stroke-dashoffset:26}
+@media (prefers-reduced-motion:no-preference){
+.p{animation:run 4.4s linear infinite}
+.b{animation:beat 3.8s ease-in-out infinite}
+.r{animation:ring 3.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes run{from{stroke-dashoffset:15}to{stroke-dashoffset:-101}}
+@keyframes beat{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes ring{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.9);opacity:0}}
+
+.scan{animation:scan 4.5s ease-in-out infinite}
+@keyframes scan{0%,100%{transform:translateY(-36px)}50%{transform:translateY(38px)}}
+.gauge{animation:gauge 5s ease-in-out infinite}
+@keyframes gauge{0%,8%{stroke-dashoffset:100}50%,88%{stroke-dashoffset:26}100%{stroke-dashoffset:100}}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:bar 3.6s ease-in-out infinite}
+@keyframes bar{0%,100%{transform:scaleY(.6)}50%{transform:scaleY(1)}}
+.lens{animation:lens 9s ease-in-out infinite}
+@keyframes lens{0%,100%{transform:translateX(-96px)}50%{transform:translateX(96px)}}
+}
+</style>
+<rect width="412" height="314" rx="16" fill="url(#surface)"/>
+<g clip-path="url(#card)"><path d="M0 16a16 16 0 0 1 16-16H396a16 16 0 0 1 16 16V116H0z" fill="url(#grid)"/><circle cx="290" cy="60" r="110" fill="url(#halo)"/><path d="M90 14h60l20 18v66h-80z" fill="#2b1533" stroke="url(#line)" stroke-width="1.5"/><path d="M150 14v18h20" fill="none" stroke="url(#line)"/><rect class="b" x="104" y="30" width="34" height="5" rx="2.5" fill="#ff9d76" style="animation-delay:-0.0s"/><rect class="b" x="104" y="44" width="52" height="5" rx="2.5" fill="#c9a8e8" style="animation-delay:-0.5s"/><rect class="b" x="104" y="56" width="46" height="5" rx="2.5" fill="#c9a8e8" style="animation-delay:-1.0s"/><rect class="b" x="104" y="68" width="52" height="5" rx="2.5" fill="#c9a8e8" style="animation-delay:-1.5s"/><rect class="b" x="104" y="80" width="30" height="5" rx="2.5" fill="#c9a8e8" style="animation-delay:-2.0s"/><path class="t" d="M172 58H238" stroke-width="7" opacity=".16"/><path class="t" d="M172 58H238" stroke-width="1.6" opacity=".6"/><path class="t p" d="M172 58H238" pathLength="100" stroke-width="3" style="animation-delay:-0s;animation-duration:2.6s"/><path d="M252 82A40 40 0 1 1 324 82" fill="none" stroke="#c3a8d3" stroke-opacity=".22" stroke-width="8" stroke-linecap="round"/><path class="t gauge" d="M252 82A40 40 0 1 1 324 82" pathLength="100" stroke-width="8"/><circle cx="288" cy="62" r="9.6" fill="#ffe3ff" opacity=".2"/><circle cx="288" cy="62" r="4" fill="#ffe3ff"/><path d="M0 116H412" stroke="#c3a8d3" stroke-opacity=".25"/><text x="24" y="146" class="m" fill="#ff9a86" text-anchor="start" style="font-size:12px">LLM APPLICATION</text><text x="368" y="146" class="m" fill="#fff1e6" text-anchor="end" style="font-size:12px">VIEW REPO</text><path d="M376 146l9-9m-7 0h7v7" fill="none" stroke="#ff937e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="23" y="178" fill="#fff1e6" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start">AI Resume Analyzer</text><text x="24" y="202" fill="#b9a3ff" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start">FastAPI · Azure AI Foundry</text><text x="24" y="230" fill="#dac5e5" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start">Built an app that turns PDF résumés into a score and</text><text x="24" y="251" fill="#dac5e5" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start">structured feedback, with JSON parsing that handles</text><text x="24" y="272" fill="#dac5e5" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start">inconsistent model responses.</text></g>
+<rect x=".5" y=".5" width="411" height="313" rx="15.5" fill="none" stroke="#c3a8d3" stroke-opacity=".25"/>
+</svg>

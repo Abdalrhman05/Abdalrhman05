@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="322" viewBox="-4 -4 420 322" role="img" aria-labelledby="title description">
+<title id="title">FocusLens</title>
+<desc id="description">Explored short-form video habits, screen time, and cognitive performance, and documented the limitations of the datasets.</desc>
+<defs>
+<linearGradient id="surface" x2="412" y2="314" gradientUnits="userSpaceOnUse"><stop stop-color="#100d19"/><stop offset=".58" stop-color="#18101f"/><stop offset="1" stop-color="#271328"/></linearGradient>
+<linearGradient id="line" x2="412" gradientUnits="userSpaceOnUse"><stop stop-color="#ffa375"/><stop offset=".49" stop-color="#fa678e"/><stop offset="1" stop-color="#a68cff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7a3a88" stop-opacity=".6"/><stop offset="1" stop-color="#432044" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="412" height="314" rx="16"/></clipPath>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#c497e5" stroke-opacity=".1"/></pattern>
+</defs>
+<style>
+.m{font-family:ui-monospace,Consolas,monospace;font-weight:700;letter-spacing:2px;font-size:12px}
+.t{fill:none;stroke:url(#line);stroke-linecap:round;stroke-linejoin:round}
+.p{stroke-dasharray:14 102;stroke-dashoffset:-42}
+.gauge{stroke-dasharray:100 200;stroke-dashoffset:26}
+@media (prefers-reduced-motion:no-preference){
+.p{animation:run 4.4s linear infinite}
+.b{animation:beat 3.8s ease-in-out infinite}
+.r{animation:ring 3.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes run{from{stroke-dashoffset:15}to{stroke-dashoffset:-101}}
+@keyframes beat{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes ring{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.9);opacity:0}}
+
+.scan{animation:scan 4.5s ease-in-out infinite}
+@keyframes scan{0%,100%{transform:translateY(-36px)}50%{transform:translateY(38px)}}
+.gauge{animation:gauge 5s ease-in-out infinite}
+@keyframes gauge{0%,8%{stroke-dashoffset:100}50%,88%{stroke-dashoffset:26}100%{stroke-dashoffset:100}}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:bar 3.6s ease-in-out infinite}
+@keyframes bar{0%,100%{transform:scaleY(.6)}50%{transform:scaleY(1)}}
+.lens{animation:lens 9s ease-in-out infinite}
+@keyframes lens{0%,100%{transform:translateX(-96px)}50%{transform:translateX(96px)}}
+}
+</style>
+<rect width="412" height="314" rx="16" fill="url(#surface)"/>
+<g clip-path="url(#card)"><path d="M0 16a16 16 0 0 1 16-16H396a16 16 0 0 1 16 16V116H0z" fill="url(#grid)"/><circle cx="208" cy="56" r="130" fill="url(#halo)"/><path d="M56 96H360M56 96V16" stroke="#c3a8d3" stroke-opacity=".35" fill="none"/><circle cx="135" cy="57" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="112" cy="52" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="87" cy="18" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="294" cy="78" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="284" cy="62" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="146" cy="64" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="117" cy="52" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="330" cy="70" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="302" cy="70" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="123" cy="21" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="155" cy="32" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="309" cy="45" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="316" cy="79" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="257" cy="67" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="211" cy="60" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="93" cy="57" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="332" cy="75" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="153" cy="34" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="324" cy="37" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="307" cy="49" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="211" cy="37" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="190" cy="61" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="113" cy="35" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="80" cy="65" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="81" cy="33" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="219" cy="45" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="201" cy="25" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="123" cy="85" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="184" cy="56" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="146" cy="66" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="168" cy="49" r="2.6" fill="#ff9d76" opacity=".75"/><circle cx="226" cy="42" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="323" cy="67" r="2.6" fill="#af98ff" opacity=".75"/><circle cx="133" cy="49" r="2.6" fill="#ff9d76" opacity=".75"/><path class="t" d="M64 38L352 68" stroke-width="7" opacity=".16"/><path class="t" d="M64 38L352 68" stroke-width="1.6" opacity=".6"/><path class="t p" d="M64 38L352 68" pathLength="100" stroke-width="3" style="animation-delay:-0s;animation-duration:5s"/><g class="lens"><circle cx="208" cy="54" r="27" fill="#f084f6" fill-opacity=".1" stroke="#ffe3ff" stroke-width="2"/><path d="M227 73l15 15" stroke="#ffe3ff" stroke-width="4" stroke-linecap="round"/></g><path d="M0 116H412" stroke="#c3a8d3" stroke-opacity=".25"/><text x="24" y="146" class="m" fill="#ff9a86" text-anchor="start" style="font-size:12px">DATA RESEARCH</text><text x="368" y="146" class="m" fill="#fff1e6" text-anchor="end" style="font-size:12px">VIEW REPO</text><path d="M376 146l9-9m-7 0h7v7" fill="none" stroke="#ff937e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="23" y="178" fill="#fff1e6" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start">FocusLens</text><text x="24" y="202" fill="#b9a3ff" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start">Python · Statistical analysis</text><text x="24" y="230" fill="#dac5e5" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start">Explored short-form video habits, screen time, and</text><text x="24" y="251" fill="#dac5e5" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start">cognitive performance, and documented the</text><text x="24" y="272" fill="#dac5e5" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start">limitations of the datasets.</text></g>
+<rect x=".5" y=".5" width="411" height="313" rx="15.5" fill="none" stroke="#c3a8d3" stroke-opacity=".25"/>
+</svg>

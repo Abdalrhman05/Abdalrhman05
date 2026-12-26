@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="60" viewBox="0 0 400 60" role="img" aria-labelledby="title description">
+<title id="title">What I do</title>
+<desc id="description">Building AI agents with n8n. Grounding LLMs with RAG. Connecting models to real workflows.</desc>
+<defs>
+<linearGradient id="surface" x2="400" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#100d19"/><stop offset=".58" stop-color="#18101f"/><stop offset="1" stop-color="#271328"/></linearGradient>
+<linearGradient id="line" x2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#ffa375"/><stop offset=".49" stop-color="#fa678e"/><stop offset="1" stop-color="#a68cff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7a3a88" stop-opacity=".6"/><stop offset="1" stop-color="#432044" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="400" height="60" rx="16"/></clipPath>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#c497e5" stroke-opacity=".1"/></pattern>
+</defs>
+<style>
+.m{font-family:ui-monospace,Consolas,monospace;font-weight:700;letter-spacing:2px;font-size:12px}
+.t{fill:none;stroke:url(#line);stroke-linecap:round;stroke-linejoin:round}
+.p{stroke-dasharray:14 102;stroke-dashoffset:-42}
+.l1,.l2{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.p{animation:run 4.4s linear infinite}
+.b{animation:beat 3.8s ease-in-out infinite}
+.r{animation:ring 3.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes run{from{stroke-dashoffset:15}to{stroke-dashoffset:-101}}
+@keyframes beat{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes ring{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.9);opacity:0}}
+.l0{animation:l0 13s linear infinite}.c0{animation:c0 13s linear infinite}@keyframes l0{0.00%,32.60%{opacity:1}32.61%,100%{opacity:0}}@keyframes c0{0%,0.00%{transform:translateX(0);animation-timing-function:steps(27,end)}13.00%,100%{transform:translateX(259.2px)}}.l1{animation:l1 13s linear infinite}.c1{animation:c1 13s linear infinite}@keyframes l1{0%,33.32%{opacity:0}33.33%,65.93%{opacity:1}65.94%,100%{opacity:0}}@keyframes c1{0%,33.33%{transform:translateX(0);animation-timing-function:steps(23,end)}46.33%,100%{transform:translateX(220.8px)}}.l2{animation:l2 13s linear infinite}.c2{animation:c2 13s linear infinite}@keyframes l2{0%,66.66%{opacity:0}66.67%,99.27%{opacity:1}99.28%,100%{opacity:0}}@keyframes c2{0%,66.67%{transform:translateX(0);animation-timing-function:steps(35,end)}79.67%,100%{transform:translateX(336.0px)}}.k{animation:k 1s steps(1,end) infinite}@keyframes k{0%,100%{opacity:1}50%{opacity:0}}}
+</style>
+<rect width="400" height="60" rx="16" fill="url(#surface)"/>
+<g clip-path="url(#card)"><rect width="400" height="60" rx="16" fill="#15101d"/><path d="M22.0 23l7 7-7 7" fill="none" stroke="#ff937e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><svg x="44.0" y="15.0" width="356" height="30"><g class="l l0"><text x="0" y="21" textLength="259.2" fill="#fff1e6" style="font:600 16px ui-monospace,Consolas,monospace">Building AI agents with n8n</text><g class="c c0" style="transform:translateX(259.2px)"><rect x="1" width="376" height="30" fill="#15101d"/><rect class="k" x="4" y="4" width="8" height="21" fill="#ff8a91"/></g></g><g class="l l1"><text x="0" y="21" textLength="220.8" fill="#fff1e6" style="font:600 16px ui-monospace,Consolas,monospace">Grounding LLMs with RAG</text><g class="c c1" style="transform:translateX(220.8px)"><rect x="1" width="376" height="30" fill="#15101d"/><rect class="k" x="4" y="4" width="8" height="21" fill="#ff8a91"/></g></g><g class="l l2"><text x="0" y="21" textLength="336.0" fill="#fff1e6" style="font:600 16px ui-monospace,Consolas,monospace">Connecting models to real workflows</text><g class="c c2" style="transform:translateX(336.0px)"><rect x="1" width="376" height="30" fill="#15101d"/><rect class="k" x="4" y="4" width="8" height="21" fill="#ff8a91"/></g></g></svg></g>
+<rect x=".5" y=".5" width="399" height="59" rx="15.5" fill="none" stroke="#c3a8d3" stroke-opacity=".25"/>
+</svg>
